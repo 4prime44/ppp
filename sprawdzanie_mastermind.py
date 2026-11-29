@@ -36,7 +36,7 @@ def sprawdzenie(wejscie, kod):
         elif (setki == kod_jedno):
             flagi[3] = '/'
             kod_jedno = 0
-        flagi[1] = '-'
+        if (flagi[1]=='0'): flagi[1] = '-'
     if (dzies == kod_dzies):
         flagi[2] = '+'
         kod_dzies = 0
@@ -50,7 +50,7 @@ def sprawdzenie(wejscie, kod):
         elif (dzies == kod_jedno):
             flagi[3] = '/'
             kod_jedno = 0
-        flagi[2]='-'
+        if (flagi[2]=='0'): flagi[2]='-'
     if (jedno == kod_jedno):
         flagi[3] = '+'
         kod_jedno = 0
@@ -64,7 +64,7 @@ def sprawdzenie(wejscie, kod):
         elif (jedno == kod_dzies):
             flagi[2]='/'
             kod_dzies=0
-        flagi[3]='-'
+        if (flagi[3]=='0'): flagi[3]='-'
     if (flagi == ['+', '+', '+', '+']):
         return "Zgadłeś sekretny kod"
     else:
