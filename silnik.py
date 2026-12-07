@@ -9,3 +9,7 @@ def generuj_kod(dlugosc=4,zakres_cyfr=(1,9),powtorzenia=True):
         if dlugosc > len(dostepne_cyfry):
             raise ValueError("za dlugie")
         return random.sample(dostepne_cyfry,dlugosc)
+
+if __name__ == '__main__':
+    sekret=generuj_kod()
+    print(sekret)
